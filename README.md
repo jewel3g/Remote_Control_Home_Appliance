@@ -70,3 +70,9 @@ Example sketch for decoding IR signals: [IRtest2](https://github.com/z3t0/Arduin
 ## License
 
 This project is licensed under the MIT License – see the LICENSE file for details.
+
+## Engineering context and validation
+
+IR decoding, relay control and embedded I/O. Before connecting mains-powered loads, verify isolation, enclosure, fusing and relay ratings; start with a low-voltage test load.
+
+This repository is part of the [electronics and embedded systems portfolio](https://jewel3g.github.io). Review source files and hardware documentation for implementation details. Production readiness and compliance are not independently verified.
