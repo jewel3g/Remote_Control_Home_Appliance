@@ -76,3 +76,7 @@ This project is licensed under the MIT License – see the LICENSE file for deta
 IR decoding, relay control and embedded I/O. Before connecting mains-powered loads, verify isolation, enclosure, fusing and relay ratings; start with a low-voltage test load.
 
 This repository is part of the [electronics and embedded systems portfolio](https://jewel3g.github.io). Review source files and hardware documentation for implementation details. Production readiness and compliance are not independently verified.
+
+## Embedded design review
+
+Document input command decoding, output state mapping and reset defaults. Proposed validation covers invalid commands, repeated inputs, actuator switching and power interruption. If mains loads are involved, use appropriately rated isolated switching hardware and review creepage, clearance and enclosure safety before deployment.
